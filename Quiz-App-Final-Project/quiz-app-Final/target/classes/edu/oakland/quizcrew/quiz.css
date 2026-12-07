@@ -1,0 +1,42 @@
+.root {
+    -fx-background-color: #f1f5f9;
+    -fx-font-family: "System";
+    -fx-font-size: 14px;
+    -fx-accent: #16487e;
+}
+
+.label, .radio-button {
+    -fx-text-fill: #152638;
+}
+
+.title {
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+}
+
+.prompt {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+}
+
+.score {
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+}
+
+.button {
+    -fx-background-color: #16487e;
+    -fx-text-fill: white;
+    -fx-padding: 8px 16px;
+}
+
+.button:hover {
+    -fx-background-color: #105991;
+}
+
+.button:focused {
+    -fx-border-color: #142b43;
+    -fx-border-width: 2px;
+    -fx-border-insets: -3px;
+    -fx-border-radius: 4px;
+}
